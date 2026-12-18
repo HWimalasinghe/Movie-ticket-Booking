@@ -83,7 +83,7 @@ OnlineTickte/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/OnlineTickte.git
+   git clone https://github.com/HWimalasinghe/Movie-ticket-Booking.git
    cd OnlineTickte
    ```
 
@@ -130,7 +130,7 @@ OnlineTickte/
 
 | Name                 | Student ID | Institute                    |
 |----------------------|------------|------------------------------|
-| Harindu WImalasinghe | IT24100600 | SLIIT — Faculty of Computing |
+| Harindu Wimalasinghe | IT24100600 | SLIIT — Faculty of Computing |
 
 ---
 
